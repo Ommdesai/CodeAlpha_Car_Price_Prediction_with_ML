@@ -100,10 +100,10 @@ Performed:
 ![Present Price vs Selling Price](images/09_present_price_vs_selling_price.png)
 
 ## Correlation Heatmap
-![Correlation Heatmap](images/10_correlation_heatmap.png)
+![Correlation Heatmap](images/12_correlation_heatmap.png)
 
 ## Feature Correlation Analysis
-![Feature Correlation](images/12_feature_correlation.png)
+![Feature Correlation](images/13_feature_correlation.png)
 
 ## Linear Regression: Actual vs Predicted
 ![Linear Regression](images/13_actual_vs_predicted_lr.png)
